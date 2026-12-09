@@ -1,10 +1,13 @@
 # Zapret Universal Presets
 
-Готовые универсальные пресеты для **NetZapret** — Windows GUI для работы с Zapret 2.
+> [!IMPORTANT]
+> **Актуальные версии пресетов (`Universal V14` и `Universal V14 Lite` со встроенным YT FIX и усилением QUIC) выходят и обновляются внутри [NetZapret](https://github.com/RixyPow/netzapret).**
+>
+> **[⬇ Скачать NetZapret для Windows](https://github.com/RixyPow/netzapret/releases/latest)** · [Вики](https://github.com/RixyPow/netzapret-wiki) · [Телеграм-канал](https://t.me/netzapret23)
+>
+> Ставить пресеты вручную не нужно: все свежие пресеты, движок Zapret 2 (`winws2`), точечный VPN (`sing-box`), прокси для Telegram без VPN и автообновление уже встроены в NetZapret. В этом репозитории лежат отдельные `.txt`-файлы пресетов (до V13) для тех, кто пользуется Zapret 2 без NetZapret.
 
-Репозиторий содержит `.txt`-пресеты, которые можно импортировать и использовать в NetZapret для настройки обхода DPI-блокировок.
-
-> **NetZapret** использует движок и формат пресетов **Zapret 2**, поэтому пресеты из этого репозитория предназначены прежде всего для работы с NetZapret и совместимыми сборками Zapret 2.
+Готовые универсальные пресеты для **[NetZapret](https://github.com/RixyPow/netzapret)** и совместимых сборок **Zapret 2**.
 
 ---
 
@@ -12,29 +15,33 @@
 
 ### Что здесь находится
 
-Здесь публикуются готовые пресеты для NetZapret.
+Здесь выложены отдельные `.txt`-файлы универсальных пресетов (до `Universal V13`).
 
-Основной пресет — **Universal V9**. Он предназначен для универсального использования и содержит правила для различных сервисов и протоколов.
+Актуальная ветка **`Universal V14` / `Universal V14 Lite`** поддерживается и обновляется напрямую в основном репозитории **[RixyPow/netzapret](https://github.com/RixyPow/netzapret)** (`presets/`).
 
-### Пресеты
+### Пресеты в этом репозитории
 
-| Файл                           | Описание                                                                                                            |
-| ------------------------------ | ------------------------------------------------------------------------------------------------------------------- |
-| `Universal_V9.txt`             | Основной универсальный пресет для NetZapret.                                                                        |
-| `Universal_V2_1.txt`           | Предыдущая версия универсального пресета.                                                                           |
-| `Universal_V2_1_voice_ALT.txt` | Альтернативная версия V2.1 для случаев, когда Discord работает в текстовом режиме, но возникают проблемы с голосом. |
+| Файл | Описание |
+| --- | --- |
+| `Universal V13 YT FIX.txt` | V13 с фиксом зарубежных узлов видео YouTube. |
+| `Universal V13 Lite.txt` | Облегчённая версия V13. |
+| `Universal V13.txt` | Полная версия V13. |
+| `Universal V12.txt` / `V12 Lite.txt` | Предыдущее поколение V12. |
+| `Universal V11.txt` / `V11 Lite.txt` | Предыдущее поколение V11. |
+| `Universal V5.txt` – `Universal V10.txt` | Архивные версии пресетов. |
+| `Universal V2.1.txt` / `V2.1 voice ALT.txt` | Ранние версии (включая альтернативу для голоса Discord). |
 
 ### Что покрывают универсальные пресеты
 
 В зависимости от версии пресета правила рассчитаны на:
 
-* YouTube / googlevideo
+* YouTube / `googlevideo`
 * Discord — текст, медиа и голосовой трафик
-* Facebook / Instagram / Twitter(X) / LinkedIn
+* Facebook / Instagram / Twitter (X) / LinkedIn
 * ChatGPT / Gemini / Notion / Claude / DeepSeek
 * RuTracker / rutor и другие торрент-ресурсы
 * Riot / Valorant / League of Legends
-* различные домены из Russia blacklist
+* различные домены из списков блокировок
 * TCP, TLS, QUIC, UDP и другие необходимые протоколы
 
 Российские сайты и адреса из исключений не должны обрабатываться десинком без необходимости.
@@ -43,22 +50,17 @@
 
 ## NetZapret
 
-Для использования пресетов рекомендуется **NetZapret**:
+Основной проект, в котором развиваются эти пресеты — **[RixyPow/netzapret](https://github.com/RixyPow/netzapret)**:
 
-[RixyPow/netzapret](https://github.com/RixyPow/netzapret?utm_source=chatgpt.com)
+* готовый графический интерфейс для Windows 10/11 — ничего настраивать вручную не нужно;
+* внутри уже есть актуальные пресеты `Universal V14` / `V14 Lite`, движок `winws2`, точечный VPN (`sing-box`), бесплатный WARP, прокси для Telegram без VPN и автообновление;
+* **[Скачать последнюю версию](https://github.com/RixyPow/netzapret/releases/latest)**.
 
-NetZapret предоставляет графический интерфейс для настройки и запуска Zapret 2, поэтому отдельная ручная настройка команд и параметров не требуется.
+### Если нужен отдельный `.txt` из этого репозитория
 
-### Как установить пресет
-
-1. Установите NetZapret.
-2. Скачайте нужный `.txt`-пресет из этого репозитория.
-3. Импортируйте пресет через NetZapret.
-4. Выберите его в списке пресетов.
-5. Запустите NetZapret.
-6. Проверьте работу нужных сервисов.
-
-Для начала рекомендуется использовать **Universal V9**.
+1. Скачайте нужный `.txt`-пресет из списка файлов выше.
+2. Импортируйте его в NetZapret (раздел «Десинк») или подключите в совместимую сборку Zapret 2.
+3. Запустите обход и проверьте работу нужных сервисов.
 
 ---
 
@@ -66,11 +68,9 @@ NetZapret предоставляет графический интерфейс �
 
 Пресеты основаны на формате и возможностях **Zapret 2**.
 
-Если вы используете оригинальный Zapret 2 или другую GUI-сборку, совместимость конкретного пресета зависит от используемых в нём параметров и правил.
+Если вы используете оригинальный Zapret 2 или другую GUI-сборку, совместимость конкретного пресета зависит от используемых в нём параметров, Lua-модулей и списков.
 
-Оригинальный проект:
-
-[Zapret 2](https://github.com/youtubediscord/zapret?utm_source=chatgpt.com)
+Оригинальный проект: [bol-van/zapret2](https://github.com/bol-van/zapret2)
 
 ---
 
@@ -78,15 +78,15 @@ NetZapret предоставляет графический интерфейс �
 
 Работа пресета зависит от конкретного провайдера, типа блокировки и текущей конфигурации сети.
 
-Десинк не решает все виды блокировок. Например, проблемы на уровне DNS или IP могут потребовать дополнительных настроек.
+Десинк не решает все виды блокировок. Например, проблемы на уровне DNS, блокировки по IP или отказ сайта по стране требуют пина в hosts или VPN (в NetZapret это решается в одном окне без конфликта с десинком).
 
 Если после запуска пресета сервис не работает:
 
 1. Проверьте DNS.
-2. Запустите диагностику/BlockCheck.
-3. Попробуйте другой пресет.
-4. Проверьте, воспроизводится ли проблема без VPN или другого сетевого ПО.
-5. Убедитесь, что используется актуальная версия NetZapret и пресета.
+2. Запустите «Проверку блокировок» и «Диагностику» в NetZapret.
+3. Попробуйте другой пресет или автоподбор маршрута («Сайт не открывается?»).
+4. Проверьте, не мешает ли другой VPN или обход на WinDivert.
+5. Убедитесь, что используется актуальная версия NetZapret и пресета `Universal V14`.
 
 ---
 
@@ -105,28 +105,6 @@ NetZapret предоставляет графический интерфейс �
 
 ---
 
-## Версии
-
-### Universal V9
-
-Текущая основная версия универсального пресета.
-
-### Universal V8
-
-Лучшая версия по совместимости.
-
-Рекомендуется начинать именно с неё.
-
-### Universal V2.1
-
-Предыдущая версия, оставленная для совместимости и сравнения.
-
-### Universal V2.1 Voice ALT
-
-Альтернативный вариант V2.1 с изменённой обработкой голосового трафика Discord.
-
----
-
 ## Дисклеймер
 
 Пресеты предоставляются **«как есть»** и предназначены для личного и образовательного использования.
@@ -141,48 +119,25 @@ NetZapret предоставляет графический интерфейс �
 
 ### About
 
-Ready-to-use universal presets for **NetZapret**, a Windows GUI for working with Zapret 2.
+> **Up-to-date presets (`Universal V14` / `Universal V14 Lite` with built-in YouTube fix and QUIC upgrade) are maintained and auto-updated inside [NetZapret](https://github.com/RixyPow/netzapret).**
+> **[Download NetZapret for Windows](https://github.com/RixyPow/netzapret/releases/latest)**
 
-This repository contains `.txt` presets designed primarily for use with NetZapret and compatible Zapret 2 builds.
+This repository keeps standalone `.txt` preset snapshots (up to `Universal V13`) for Zapret 2.
 
 ### Presets
 
-| File                           | Description                                                                              |
-| ------------------------------ | ---------------------------------------------------------------------------------------- |
-| `Universal_V9.txt`             | Current main universal preset for NetZapret.                                             |
-| `Universal_V2_1.txt`           | Previous version of the universal preset.                                                |
-| `Universal_V2_1_voice_ALT.txt` | Alternative V2.1 preset for cases where Discord text works but voice traffic has issues. |
+| File | Description |
+| --- | --- |
+| `Universal V13 YT FIX.txt` | V13 preset with YouTube video node fix. |
+| `Universal V13 Lite.txt` | Lightweight V13 preset. |
+| `Universal V13.txt` | Full V13 preset. |
+| `Universal V5.txt` – `V12.txt` | Previous and archived preset versions. |
 
-### NetZapret
+### NetZapret & Zapret 2
 
-Recommended GUI for using these presets:
-
-[RixyPow/netzapret](https://github.com/RixyPow/netzapret?utm_source=chatgpt.com)
-
-Download the preset, import it into NetZapret, select it, and start the service.
-
-### Zapret 2
-
-The presets use the format and capabilities of **Zapret 2**.
-
-Original project:
-
-[Zapret 2](https://github.com/youtubediscord/zapret?utm_source=chatgpt.com)
-
-### Troubleshooting
-
-If a service does not work with a preset:
-
-1. Check your DNS configuration.
-2. Run BlockCheck/diagnostics.
-3. Try another preset.
-4. Check whether VPN or other network software affects the connection.
-5. Make sure NetZapret and the preset are up to date.
+* Main GUI application with built-in latest presets, split-tunnel VPN (`sing-box`), Telegram proxy and auto-updates: **[RixyPow/netzapret](https://github.com/RixyPow/netzapret)**
+* Original Zapret 2 project: **[bol-van/zapret2](https://github.com/bol-van/zapret2)**
 
 ### Disclaimer
 
-Presets are provided **“as is”** for personal and educational use.
-
-Results may vary depending on the ISP, network configuration, NetZapret/Zapret 2 version, and current blocking methods.
-
-Users are responsible for complying with the laws applicable in their jurisdiction.
+Presets are provided **“as is”** for personal and educational use. Results depend on ISP, network setup, and current filtering methods. Users are responsible for complying with local laws.
